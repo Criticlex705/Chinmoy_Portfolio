@@ -489,7 +489,7 @@ body.menu-open .mobile-menu {
 
 .w-media {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
     align-content: start;
     align-self: start;
@@ -685,6 +685,7 @@ html.js .edu-row.reveal {
     .tools { display: none; }
     .section { padding: 92px 22px; }
     .sec-head { margin-bottom: 48px; }
+    .w-media { grid-template-columns: 1fr; }
     .edu-row { grid-template-columns: 96px 1fr; gap: 22px; }
     .site-foot { flex-direction: column; gap: 10px; text-align: center; }
     .guides i:first-child { left: 16px; }
